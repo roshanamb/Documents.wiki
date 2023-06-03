@@ -191,7 +191,9 @@ Just to be clear, this tie breaking only comes in after the methods have been co
 >     This time the **_method with the optional parameter is used_** because the int to int conversion is preferred over the int to double one.
 
 # Ref & Out Overloading
+Both ref and out cannot be used in method overloading simultaneously. However, ref and out are treated differently at run-time but they are treated same at compile time. CLR doesn't differentiates between the two while it created IL for ref and out. IL code created with ref and out are same. See [here](https://www.c-sharpcorner.com/UploadFile/ee2cec/why-we-cannot-have-overload-method-with-only-difference-as-o/) for details.
 
+A **_compile-time error occurs_** if two members are declared in the same type with signatures that would be the same if all parameters in both methods with out modifiers were changed to ref modifiers.
 
 # Named Arguments
 Named arguments - another feature introduced in C# 4 - can be used to effectively reduce the set of applicable function members by ruling out ones which have the "wrong" parameter names. Here's a change to an early simple example - all I've done is change the calling code to specify an argument name.
