@@ -1,3 +1,5 @@
 Welcome to the Documents wiki!
 
 1. [Readonly & Constant](https://github.com/roshanamb/Documents/wiki/Readonly-And-Constant)
+2. [Overloading](https://github.com/roshanamb/Documents/wiki/Overloading)
+3. [Int32.Parse(), Convert.ToInt32(), and Int32.TryParse()](https://github.com/roshanamb/Documents/wiki/_new)
