@@ -1,4 +1,4 @@
-15 great books to learn Python - that you can get for 7% of the cover price right now!
+15 great books to learn Python
 
 1. Learn Python 3 The Hard Way - https://lnkd.in/eWZf9GiN
 2. Learn More Python 3 The Hard Way - https://lnkd.in/eU89QP25
@@ -16,4 +16,4 @@
 14. Python Without Fear - https://lnkd.in/eZ57cE6K
 15. The Python 3 Standard Library By Example - https://lnkd.in/eph9XMXW
 
-You get all of these worth over £475 for around £25 right now through Humble’s Book Bundle and support charity, details here: https://lnkd.in/e-EseA8n
+details here: https://lnkd.in/e-EseA8n
