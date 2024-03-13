@@ -8,18 +8,18 @@ ViewBag is just a wrapper around the ViewData.
 
 ## ViewData Example
  
-> `//Controller Code`
-> `public ActionResult Index() {`
->       `List<string> Student = new List<string>(); Student.Add("Jignesh");`
->       `ViewData["Student"] = Student;`
->       `return View();`
-> `}`
-> `//page code`
-> `<ul>`
->     `<% foreach (var student in ViewData["Student"] as List<string>) { %>`
->     `<li><%: student%></li>`
->     `<% } %>`
-> `</ul>`
+> //Controller Code
+> public ActionResult Index() {
+>       List<string> Student = new List<string>(); Student.Add("Jignesh");
+>       ViewData["Student"] = Student;
+>       return View();
+> }
+> //page code
+> <ul>
+>     <% foreach (var student in ViewData["Student"] as List<string>) { %>
+>     <li><%: student%></li>
+>     <% } %>
+> </ul>
 
 ## ViewBag Example
  
