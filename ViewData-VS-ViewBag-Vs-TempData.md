@@ -6,6 +6,8 @@ ViewBag is very similar to ViewData. ViewBag is a dynamic property (dynamic keyw
 ViewBag is able to set and get value dynamically and able to add any number of additional fields without converting it to strongly typed. 
 ViewBag is just a wrapper around the ViewData.
 
+TempData is a dictionary which is derived from TempDataDictionary class. TempData is stored data just like live session for short time. TempData keeps data for the time of HTTP Request, which means that it holds data between two consecutive requests. TempData helps us to transfer data between controllers or between actions. TempData internally use Session variables. Note that TempData is only work during the current and subsequent request. It is generally used to store one time messages. With the help of the TempData.Keep() method we can keep value in TempData object after request completion.
+
 ## ViewData Example
  
 >      //Controller Code
@@ -36,29 +38,21 @@ ViewBag is just a wrapper around the ViewData.
 >          <% } %>
 >      </ul>
 
-TempData is a dictionary which is derived from TempDataDictionary class. TempData is stored data just like live session for short time. TempData keeps data for the time of HTTP Request, which means that it holds data between two consecutive requests. TempData helps us to transfer data between controllers or between actions. TempData internally use Session variables. Note that TempData is only work during the current and subsequent request. It is generally used to store one time messages. With the help of the TempData.Keep() method we can keep value in TempData object after request completion.
-
-TempData Example
+## TempData Example
  
-//Controller Code
-public ActionResult Index()
-{
-    List<string> Student = new List<string>();
-    Student.Add("Jignesh");
-    Student.Add("Tejas");
-    Student.Add("Rakesh");
-
-    TempData["Student"] = Student;
-    return View();
-}
-//page code
-<ul>
-    <% foreach (var student in TempData["Student"] as List<string>)
-        { %>
-    <li><%: student%></li>
-    <% } %>
-</ul>
-C#
+>       //Controller Code
+>       public ActionResult Index() {
+>           List<string> Student = new List<string>();
+>           Student.Add("Jignesh");
+>           TempData["Student"] = Student;
+>           return View();
+>       }
+>       //page code
+>       <ul>
+>           <% foreach (var student in TempData["Student"] as List<string>){ %>
+>           <li><%: student%></li>
+>           <% } %>
+>       </ul>
 
 ## ViewData VS ViewBag VS TempData
 
