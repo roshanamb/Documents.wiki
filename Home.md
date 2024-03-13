@@ -12,3 +12,7 @@
 * [Filters Vs Middleware](https://github.com/roshanamb/Documents/wiki/.Net-Core-Middleware-vs-Filter)
 * [AddSingleton vs AddScoped vs AddTransient](https://github.com/roshanamb/Documents/wiki/.Net-Core---Singleton-vs-Scoped-vs-Transient-Instance)
 
+MVC
+
+* [HtmlRender vs HtmlPartial](https://github.com/roshanamb/Documents/wiki/Html.RenderPartial-vs-Html.Partial-vs-Html.RenderAction-vs-Html.Action)
+
