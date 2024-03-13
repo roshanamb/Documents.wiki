@@ -56,4 +56,15 @@ TempData is a dictionary which is derived from TempDataDictionary class. TempDat
 
 ## ViewData VS ViewBag VS TempData
 
+| ViewData  | ViewBag | TempData |
+| --- | --- | --- |
+| It is Key-Value Dictionary collection  | It is a type object  | It is Key-Value Dictionary collection |
+| ViewData is a dictionary object and it is property of ControllerBase class  | ViewBag is Dynamic property of ControllerBase class.  | TempData is a dictionary object and it is property of controllerBase class.   |
+| ViewData is Faster than ViewBag | ViewBag is slower than ViewData | NA |
+| Type Conversion code is required while enumerating | In depth, ViewBag is used dynamic, so there is no need to type conversion while enumerating. | Type Conversion code is required while enumerating |
+| Its value becomes null if redirection has occurred. | Same as ViewData | TempData is used to pass data between two consecutive requests. |
+| It lies only during the current request. | Same as ViewData | TempData only works during the current and subsequent request |
 
+## Conclusion
+We have three options: ViewData, ViewBag and TeampData for passing data from controller to view and in next request. 
+ViewData and ViewBag are almost similar and it helps us to transfer the data from controller to view whereas TempData also works during the current and subsequent requests.
