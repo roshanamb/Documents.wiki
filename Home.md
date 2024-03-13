@@ -1,14 +1,14 @@
-Welcome to the Documents wiki!
+.NET Framework & Basic Concepts
 
-1. [Readonly & Constant](https://github.com/roshanamb/Documents/wiki/Readonly-And-Constant)
-2. [Overloading](https://github.com/roshanamb/Documents/wiki/Overloading)
-3. [Int32.Parse(), Convert.ToInt32(), and Int32.TryParse()](https://github.com/roshanamb/Documents/wiki/_new)
-4. [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
+* [Readonly & Constant](https://github.com/roshanamb/Documents/wiki/Readonly-And-Constant)
+* [Overloading](https://github.com/roshanamb/Documents/wiki/Overloading)
+* [Int32.Parse(), Convert.ToInt32(), and Int32.TryParse()](https://github.com/roshanamb/Documents/wiki/_new)
+* [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
 
 .NET Core
 
 * [Filters](https://github.com/roshanamb/Documents/wiki/.Net-Core---Filters)
 * [Middleware](https://github.com/roshanamb/Documents/wiki/.Net-Core-Middleware)
 * [Filters Vs Middleware](https://github.com/roshanamb/Documents/wiki/.Net-Core-Middleware-vs-Filter)
-* [AddSingleton vs AddScoped vs AddTransient](https://github.com/roshanamb/Documents/wiki/ASP.NET-Core---Singleton-vs-Scoped-vs-Transient-Instance)
+* [AddSingleton vs AddScoped vs AddTransient](https://github.com/roshanamb/Documents/wiki/.Net-Core---Singleton-vs-Scoped-vs-Transient-Instance)
 
