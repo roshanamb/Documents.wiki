@@ -6,3 +6,8 @@ Welcome to the Documents wiki!
 4. [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
 5. [AddSingleton vs AddScoped vs AddTransient](https://github.com/roshanamb/Documents/wiki/ASP.NET-Core---Singleton-vs-Scoped-vs-Transient-Instance)
 
+
+1. [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
+1. [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
+1. [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
+
