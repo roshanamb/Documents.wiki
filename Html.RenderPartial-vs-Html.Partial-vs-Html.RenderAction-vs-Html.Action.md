@@ -11,8 +11,11 @@ Let we split this stuff in two ways based on binding the static and dynamic cont
 **RenderPartial** will render the view on the _same controller_. But **RenderAction** will execute the _action method_ , then builds a model and returns a view result.
 
 **Render Partial** : Use Html.Partial when you are rendering static content.
+
 **Action Partial** : Use Html.Action when handling dynamic Content/data.
+
 **Html.Partial**   : Display a static menu for all users from the partial view, then we can use Render partial. @Html.Partial(“_partialName”, model)
+
 **Html.Action**    : If we need to display different menu items based on the user level, then we can use Action Partial.
 
 
