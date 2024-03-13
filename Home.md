@@ -2,7 +2,7 @@
 
 * [Readonly & Constant](https://github.com/roshanamb/Documents/wiki/Readonly-And-Constant)
 * [Overloading](https://github.com/roshanamb/Documents/wiki/Overloading)
-* [Int32.Parse(), Convert.ToInt32(), and Int32.TryParse()](https://github.com/roshanamb/Documents/wiki/_new)
+* [Int32.Parse(), Convert.ToInt32(), and Int32.TryParse()](https://github.com/roshanamb/Documents/wiki/Int32.Parse(),-Convert.ToInt32(),-and-Int32.TryParse())
 * [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
 
 .NET Core
