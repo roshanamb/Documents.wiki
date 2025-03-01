@@ -1,15 +1,15 @@
-### JavaScripts 
+### Operating System (OS)
 
-* [JS Basic](https://www.youtube.com/watch?v=pN6jk0uUrD8&list=PLlasXeu85E9cQ32gLCvAvr9vNaUccPVNP)
-* [Lexical environment & Scope chain](https://www.youtube.com/watch?v=uH-tVP8MUs8) -- Lexical environment created when execution context get created
+* [Topics](https://github.com/roshanamb/Documents/wiki/OS_Topics)
 
 ### Data Structure & Algorithm (DSA)
 
 * [Topics]
 
-### Operating System (OS)
+### JavaScripts 
 
-* [Topics]
+* [JS Basic](https://www.youtube.com/watch?v=pN6jk0uUrD8&list=PLlasXeu85E9cQ32gLCvAvr9vNaUccPVNP)
+* [Lexical environment & Scope chain](https://www.youtube.com/watch?v=uH-tVP8MUs8) -- Lexical environment created when execution context get created
 
 ### .NET Framework & Basic Concepts
 
