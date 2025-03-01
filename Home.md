@@ -1,3 +1,7 @@
+JavaScripts
+
+* [Lexical environment & Scope chain] (https://www.youtube.com/watch?v=uH-tVP8MUs8)
+
 .NET Framework & Basic Concepts
 
 * [Readonly & Constant](https://github.com/roshanamb/Documents/wiki/Readonly-And-Constant)
