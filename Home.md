@@ -1,6 +1,6 @@
 JavaScripts
 
-* [Lexical environment & Scope chain] (https://www.youtube.com/watch?v=uH-tVP8MUs8)
+* [Lexical environment & Scope chain](https://www.youtube.com/watch?v=uH-tVP8MUs8)
 
 .NET Framework & Basic Concepts
 
