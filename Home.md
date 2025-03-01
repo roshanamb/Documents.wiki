@@ -1,33 +1,100 @@
 ### Operating System (OS)
+<details>
+  <summary>Operating System (OS)</summary>
 
 * [Topics](https://github.com/roshanamb/Documents/wiki/OS_Topics)
+</details>
+
+***
 
 ### Data Structure & Algorithm (DSA)
+<details>
+  <summary>Basic</summary>
 
 * [Topics]
+</details>
 
-### JavaScripts 
+***
+
+
+### JavaScripts
+<details>
+  <summary>Basic Concepts</summary>
 
 * [JS Basic](https://www.youtube.com/watch?v=pN6jk0uUrD8&list=PLlasXeu85E9cQ32gLCvAvr9vNaUccPVNP)
 * [Lexical environment & Scope chain](https://www.youtube.com/watch?v=uH-tVP8MUs8) -- Lexical environment created when execution context get created
+</details>
 
-### .NET Framework & Basic Concepts
+***
+
+
+### Dot Net
+<details>
+  <summary>.NET Framework & Basic Concepts</summary>
 
 * [Readonly & Constant](https://github.com/roshanamb/Documents/wiki/Readonly-And-Constant)
 * [Overloading](https://github.com/roshanamb/Documents/wiki/Overloading)
 * [Int32.Parse(), Convert.ToInt32(), and Int32.TryParse()](https://github.com/roshanamb/Documents/wiki/Int32.Parse(),-Convert.ToInt32(),-and-Int32.TryParse())
 * [Reflection vs Dynamic vs Var vs Object](https://github.com/roshanamb/Documents/wiki/Reflection-vs-Dynamic-vs-Var)
-
-### .NET Core
+</details>
+<details>
+  <summary>.NET Core</summary>
 
 * [Filters](https://github.com/roshanamb/Documents/wiki/.Net-Core---Filters)
 * [Middleware](https://github.com/roshanamb/Documents/wiki/.Net-Core-Middleware)
 * [Filters Vs Middleware](https://github.com/roshanamb/Documents/wiki/.Net-Core-Middleware-vs-Filter)
 * [AddSingleton vs AddScoped vs AddTransient](https://github.com/roshanamb/Documents/wiki/.Net-Core---Singleton-vs-Scoped-vs-Transient-Instance)
-
-### MVC
+</details>
+<details>
+  <summary>MVC</summary>
 
 * [HtmlRender vs HtmlPartial](https://github.com/roshanamb/Documents/wiki/Html.RenderPartial-vs-Html.Partial-vs-Html.RenderAction-vs-Html.Action)
 * [ViewData, ViewBag & TempData](https://github.com/roshanamb/Documents/wiki/ViewData-VS-ViewBag-Vs-TempData)
 * [TempData Keep() vs Peek()](https://github.com/roshanamb/Documents/wiki/TempData-Keep()-vs-Peek())
+</details>
+
+***
+
+
+### Books & Links
+<details>
+  <summary>Software Architecture</summary>
+  
+  ### 15 great books to learn Software Architecture
+1. Fundamentals of Software Architecture - https://lnkd.in/e2H28iRM
+1. Software Architecture: The Hard Parts - https://lnkd.in/eqXrxKAd
+1. Building Evolutionary Architectures - https://lnkd.in/eC6fyaQj
+1. The Software Architect Elevator - https://lnkd.in/ehez3eVe
+1. Foundations of Scalable Systems - https://lnkd.in/ebvhF3mU
+1. Learning Domain-Driven Design - https://lnkd.in/eD9wYXzW
+1. Software Architecture Metrics - https://lnkd.in/e6pwdQWk
+1. Mastering API Architecture - https://lnkd.in/ec_Tpjca
+1. Building Event-Driven Microservices - https://lnkd.in/etGSc9Y5
+1. Microservices Up & Running - https://lnkd.in/eCgeH6JR
+1. The Art of Agile Development - https://lnkd.in/ehRJyVWY
+1. Flow Architectures - https://lnkd.in/eGb6kZ9D
+1. Building Micro-Frontends - https://lnkd.in/e5sUWdJJ
+1. Monolith to Microservices - https://lnkd.in/eazki64u
+1. Continuous API Management - https://lnkd.in/emEQBxSQ
+</details>
+<details>
+  <summary>Python</summary>
+  
+  ### 15 great books to learn Python
+1. Learn Python 3 The Hard Way - https://lnkd.in/eWZf9GiN
+2. Learn More Python 3 The Hard Way - https://lnkd.in/eU89QP25
+3. Python Programming With Design Patterns - https://lnkd.in/eWME8esT
+4. Data Structures and Algorithms in Python - https://lnkd.in/e-EH5X6Z
+5. Python Distilled - https://lnkd.in/esY7GC-A
+6. Effective Python - https://lnkd.in/ekJp4B9R
+7. Supercharged Python - https://lnkd.in/eNfPZuNk
+8. Python for Programmers - https://lnkd.in/eekKP4bc
+9. Begin to Code With Python - https://lnkd.in/eqDAE9wA
+10. Learn Enough Python To Be Dangerous - https://lnkd.in/eZSWvvGE
+11. Pandas for Everyone - https://lnkd.in/ep28QWaD
+12. Machine Learning With Python For Everyone - https://lnkd.in/e7v_bUVS
+13. Foundational Python for Data Science - https://lnkd.in/ebwcPTd3
+14. Python Without Fear - https://lnkd.in/eZ57cE6K
+15. The Python 3 Standard Library By Example - https://lnkd.in/eph9XMXW
+</details>
 
