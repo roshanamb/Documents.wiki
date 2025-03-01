@@ -11,7 +11,7 @@
 <details>
   <summary>Basic</summary>
 
-* [Topics]
+* [Topics](https://github.com/roshanamb/Documents/wiki/DSA_Topics)
 </details>
 
 ***
