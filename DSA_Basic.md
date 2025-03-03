@@ -18,7 +18,9 @@ An algo is a step-by-step procedure to solve a problem. A good algo should be op
 A BFA is a straightforward (the first approach that comes to our mind on seeing the problem), simple, comprehensive search strategy that systematically iterate every possibility available to solve that problem until a problem’s answer is discovered. It’s a generic approach to problem-solving that’s employed when the issue is small enough to make an in-depth investigation possible. However, because of their high temporal complexity, BFA techniques are inefficient for large-scale issues.
 
 **Example:**
-If there is a lock of 4-digit PIN. The digits to be chosen from 0-9 then the brute force will be trying all possible combinations one by one like 0001, 0002, 0003, 0004, and so on until we get the right PIN. In the worst case, it	will take 10,000 tries to find the right combination.
+
+     If there is a lock of 4-digit PIN. The digits to be chosen from 0-9 then the brute force will be trying all possible combinations one by one like 
+     0001, 0002, 0003, 0004, and so on until we get the right PIN. In the worst case, it	will take 10,000 tries to find the right combination.
 
 **Key takeaways:**
 1. **Methodical Listing:** Brute force algorithms investigate every potential solution to an issue, usually in an organized and detailed way. This involves attempting each option in a specified order.
