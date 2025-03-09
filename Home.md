@@ -33,6 +33,7 @@
   <summary>Basic Concepts</summary>
 
 * [Security Basics](https://www.youtube.com/watch?v=BQwKZ6zfyk0&list=PLJq-63ZRPdBt-RFGwsJO9Pv6A8ZwYHua9)
+* [Computer Networking - Network Topology, DNS, TCP/IP, OSI](https://www.youtube.com/watch?v=jQ6_XhsMwws&list=PLJq-63ZRPdBsuf5tc_YP1hKdoakZ-x0rH&index=4)
 * [TCP vs UDP](https://github.com/roshanamb/Documents/wiki/TCP-%E2%80%90-UDP)
 </details>
 
