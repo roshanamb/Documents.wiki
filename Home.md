@@ -39,6 +39,16 @@
 
 ***
 
+### System Design
+<details>
+  <summary>System Design</summary>
+
+* [System Design Basics](https://www.youtube.com/watch?v=yioOQ4ItYuo&list=PLJq-63ZRPdBt423WbyAD1YZO0Ljo1pzvY)
+
+</details>
+
+***
+
 
 ### Dot Net
 <details>
