@@ -7,6 +7,8 @@
 
 ***
 
+***
+
 ### Data Structure & Algorithm (DSA)
 <details>
   <summary>Basic</summary>
@@ -23,6 +25,16 @@
 
 * [JS Basic](https://www.youtube.com/watch?v=pN6jk0uUrD8&list=PLlasXeu85E9cQ32gLCvAvr9vNaUccPVNP)
 * [Lexical environment & Scope chain](https://www.youtube.com/watch?v=uH-tVP8MUs8) -- Lexical environment created when execution context get created
+</details>
+
+***
+
+
+### Network
+<details>
+  <summary>Basic Concepts</summary>
+
+* [TCP vs UDP](https://www.youtube.com/watch?v=R6zjflp4z50)
 </details>
 
 ***
@@ -97,4 +109,5 @@
 14. Python Without Fear - https://lnkd.in/eZ57cE6K
 15. The Python 3 Standard Library By Example - https://lnkd.in/eph9XMXW
 </details>
+
 
