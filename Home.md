@@ -34,7 +34,7 @@
 <details>
   <summary>Basic Concepts</summary>
 
-* [TCP vs UDP](https://www.youtube.com/watch?v=R6zjflp4z50)
+* [TCP vs UDP](https://github.com/roshanamb/Documents/wiki/TCP-%E2%80%90-UDP)
 </details>
 
 ***
