@@ -43,7 +43,9 @@
 <details>
   <summary>System Design</summary>
 
-* [System Design Basics](https://www.youtube.com/watch?v=yioOQ4ItYuo&list=PLJq-63ZRPdBt423WbyAD1YZO0Ljo1pzvY)
+* [System Design Basic Concepts](https://www.youtube.com/watch?v=yioOQ4ItYuo&list=PLJq-63ZRPdBt423WbyAD1YZO0Ljo1pzvY)
+* [System Design Questions - 1](https://www.youtube.com/watch?v=Cg3XIqs_-4c&list=PLRtLu6rCuAlkO-HiER3AKoKkSG5DPp9TX)
+* [System Design Questions - 2](https://www.youtube.com/watch?v=su3-fAEePs0&list=PLJq-63ZRPdBssWTtcUlbngD_O5HaxXu6k)
 
 </details>
 
