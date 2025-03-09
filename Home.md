@@ -50,6 +50,7 @@
 </details>
 <details>
   <summary>.NET Core</summary>
+
 * [Authentication & Authorization](https://github.com/roshanamb/Documents/wiki/API-Authentication)
 * [Filters](https://github.com/roshanamb/Documents/wiki/.Net-Core---Filters)
 * [Middleware](https://github.com/roshanamb/Documents/wiki/.Net-Core-Middleware)
