@@ -1,3 +1,12 @@
+### Interview Preparation
+<details>
+  <summary>Interview Preparation</summary>
+
+* ![InterviewPrep](file:///C:/Users/Admin/Downloads/Interview%20Prep.JPG)
+</details>
+
+***
+
 ### Operating System (OS)
 <details>
   <summary>Operating System (OS)</summary>
