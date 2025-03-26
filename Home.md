@@ -2,7 +2,7 @@
 <details>
   <summary>Interview Preparation</summary>
 
-* ![InterviewPrep](file:///C:/Users/Admin/Downloads/Interview%20Prep.JPG)
+* ![Interview Prep](https://github.com/user-attachments/assets/67cc599c-bc76-470c-a158-9318d870f701)
 </details>
 
 ***
