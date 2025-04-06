@@ -1,6 +1,8 @@
 # **Pattern to solve any DSA problem** 
 
-**Refrences** :- [DSA 15 important patterns](https://www.youtube.com/watch?v=DjYZk8nrXVY)
+**Refrences** :- 
+* [DSA 15 important patterns](https://www.youtube.com/watch?v=DjYZk8nrXVY)
+* [LeetCode Pattern](https://www.youtube.com/watch?v=b139yf7Ik-E&list=PLCZ2MME8uzMidVBgvIYq99C0VJ9a0gG7U&index=7)
 
 When tackling **Data Structures and Algorithms (DSA)** problems, there are several common patterns that can help you approach and solve them effectively. Here are some widely recognized ones:
 
