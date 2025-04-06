@@ -9,14 +9,4 @@
 
 # References
 * [WilliamFiset - Full DSA working with picture](https://www.youtube.com/@WilliamFiset-videos/playlists)
-
-
-## 15 important patterns to solveany DSA problem
-
-| **Pattern Name**  | **Description** |
-| --- | --- |
-| **Basic Problem** | ddada|
-
-
-
-![DSA_Topics](https://github.com/user-attachments/assets/c998f123-12d6-4675-bf9d-e80ba148a6e2)
+* [Programiz](https://www.programiz.com/dsa/data-structure-types)
