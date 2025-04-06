@@ -8,5 +8,5 @@
 
 
 # References
-* [WilliamFiset - Full DSA working with picture](https://www.youtube.com/@WilliamFiset-videos/playlists)
+* [WilliamFiset - Full DSA working with animation](https://www.youtube.com/@WilliamFiset-videos/playlists)
 * [Programiz](https://www.programiz.com/dsa/data-structure-types)
