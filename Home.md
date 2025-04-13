@@ -22,6 +22,7 @@
   <summary>Basic</summary>
 
 * [Topics](https://github.com/roshanamb/Documents/wiki/DSA_Topics)
+* [Basic of Algorithms](https://github.com/roshanamb/Documents/wiki/DSA_Basic)
 * [Patterns to solve DSA problem](https://github.com/roshanamb/Documents/wiki/DSA_Pattern)
 </details>
 
