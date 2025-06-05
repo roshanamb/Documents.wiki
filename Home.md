@@ -31,10 +31,12 @@
 
 ### JavaScripts
 <details>
-  <summary>Basic Concepts</summary>
+  <summary>JS Concepts</summary>
 
-* [JS Basic](https://www.youtube.com/watch?v=pN6jk0uUrD8&list=PLlasXeu85E9cQ32gLCvAvr9vNaUccPVNP)
+* [JavaScript Concepts by NamasteDev.com](https://namastedev.com/learn/namaste-javascript/ep-01-how-javascript-works-execution-context)
 * [Lexical environment & Scope chain](https://www.youtube.com/watch?v=uH-tVP8MUs8) -- Lexical environment created when execution context get created
+
+* [JavaScript interview Questions by Piyush Garg](https://www.youtube.com/watch?v=gPKzwAORly8&list=PLinedj3B30sDi0keEOQU3n5p3Op28eN2e)
 </details>
 
 ***
