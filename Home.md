@@ -36,6 +36,7 @@
 * [JavaScript Concepts by NamasteDev.com](https://namastedev.com/learn/namaste-javascript/ep-01-how-javascript-works-execution-context)
 * [Lexical environment & Scope chain](https://www.youtube.com/watch?v=uH-tVP8MUs8) -- Lexical environment created when execution context get created
 
+* [JavaScript Concepts by by Piyush Garg](https://www.youtube.com/watch?v=5hqLNHCq_l8&list=PLinedj3B30sDFRdgPYvjnBs2JsDdHPIMv&index=1)
 * [JavaScript interview Questions by Piyush Garg](https://www.youtube.com/watch?v=gPKzwAORly8&list=PLinedj3B30sDi0keEOQU3n5p3Op28eN2e)
 </details>
 
