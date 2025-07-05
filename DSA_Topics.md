@@ -1,7 +1,6 @@
 ## DSA Roadmap
 
-* ![DSA Roadmap](file:///C:/Users/Admin/Downloads/DSA%Roadmap.JPG)
-
+* ![DSA Roadmap](file:///C:/Users/Admin/Downloads/DSA%Roadmap.jpg)
 
 ## DSA Topics
 
