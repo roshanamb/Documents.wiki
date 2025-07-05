@@ -1,6 +1,6 @@
 ## DSA Roadmap
 
-* ![DSA Roadmap](file:///C:/Users/Admin/Downloads/DSA%Roadmap.jpg)
+* ![DSA Roadmap](https://github.com/user-attachments/assets/80b48cc5-bc97-47db-92a3-7d18cc46926f)
 
 ## DSA Topics
 
