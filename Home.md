@@ -1,8 +1,9 @@
 ### Interview Preparation
 <details>
-  <summary>Interview Preparation</summary>
+  <summary>Interview</summary>
 
 * ![Interview Prep](https://github.com/user-attachments/assets/67cc599c-bc76-470c-a158-9318d870f701)
+* [Interview Questions](https://github.com/roshanamb/Documents/wiki/Interview-Questions)
 </details>
 
 ***
