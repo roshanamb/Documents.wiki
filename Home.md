@@ -42,6 +42,16 @@
 
 ***
 
+### Cloud
+<details>
+  <summary>Cloud Concepts</summary>
+
+* ![Cloud Cheat Sheet](https://github.com/user-attachments/assets/d7fc8dcf-6b86-408d-b2fc-097800d10814)
+
+</details>
+
+***
+
 ### Network & Security
 <details>
   <summary>Basic Concepts</summary>
