@@ -64,7 +64,14 @@
 
 ***
 
-### System Design
+### System & Architecture Design
+<details>
+  <summary>Architecture & Principles</summary>
+
+* [SOLID Principle](https://github.com/roshanamb/Documents/wiki/SOLID-Principles)
+* [Clean Architecture](https://github.com/roshanamb/Documents/wiki/Clean-Architecture)
+
+</details>
 <details>
   <summary>System Design</summary>
 
