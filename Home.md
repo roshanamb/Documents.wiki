@@ -69,6 +69,7 @@
   <summary>Architecture & Principles</summary>
 
 * [SOLID Principle](https://github.com/roshanamb/Documents/wiki/SOLID-Principles)
+* [Design Patterns](https://github.com/roshanamb/Documents/wiki/Design-Patterns)
 * [Clean Architecture](https://github.com/roshanamb/Documents/wiki/Clean-Architecture)
 
 </details>
