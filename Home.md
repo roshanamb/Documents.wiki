@@ -12,7 +12,7 @@
 <details>
   <summary>AI Topics</summary>
 
-* ![AI Skills Need To Master](https://github.com/roshanamb/Documents/wiki/AI-Skills-Need-To-Master)
+* [AI Skills Need To Master](https://github.com/roshanamb/Documents/wiki/AI-Skills-Need-To-Master)
 </details>
 
 ---
