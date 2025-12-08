@@ -6,7 +6,16 @@
 * [Interview Questions](https://github.com/roshanamb/Documents/wiki/Interview-Questions)
 </details>
 
-***
+---
+
+### AI
+<details>
+  <summary>AI Topics</summary>
+
+* ![AI Skills Need To Master](https://github.com/user-attachments/assets/f27c84c9-cc70-438b-b4aa-82bbcb2a7f08)
+</details>
+
+---
 
 ### Operating System (OS)
 <details>
