@@ -13,6 +13,7 @@
   <summary>AI Topics</summary>
 
 * [AI Skills Need To Master](https://github.com/roshanamb/Documents/wiki/AI-Skills-Need-To-Master)
+* [Supervised Vs Unsupervised Vs Reinforcement Learning](https://github.com/roshanamb/Documents/wiki/Supervised-vs-Unsupervised-vs-Reinforcement-Learning)
 </details>
 
 ---
