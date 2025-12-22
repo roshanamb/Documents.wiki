@@ -85,7 +85,8 @@
 </details>
 <details>
   <summary>System Design</summary>
-
+* [Complete System Design Concepts](https://github.com/ashishps1/awesome-system-design-resources/blob/main/README.md)
+* [Complete System Design Low Level Design](https://github.com/ashishps1/awesome-low-level-design/blob/main/README.md)
 * [Step by Step Guide to tackle System Design Interview](https://www.youtube.com/watch?v=bUHFg8CZFws)
 * [Interview Preparation Series](https://www.youtube.com/watch?v=3loACSxowRU&list=PLhgw50vUymycJPN6ZbGTpVKAJ0cL4OEH3)
 * [Cheat Sheet](https://github.com/roshanamb/Documents/wiki/SystemDesign_CheatSheet)
