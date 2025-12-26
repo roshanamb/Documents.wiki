@@ -5,6 +5,9 @@
 
 <img width="382" height="427" alt="image" src="https://github.com/user-attachments/assets/8d620713-1dcd-431f-97fc-0843d19a907c" />
 
+<img width="473" height="641" alt="image" src="https://github.com/user-attachments/assets/490af2d7-e8e6-49a4-8e06-98a44c53fecf" />
+
+
 
 * mkdir eCommerce
 * cd eCommerce
