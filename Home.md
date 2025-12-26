@@ -12,7 +12,7 @@
 <details>
   <summary>Project Creation</summary>
 
-* ![Project Structre for CLean Code](https://github.com/roshanamb/Documents/wiki/Project-Creation)
+* [Project Structre for CLean Code](https://github.com/roshanamb/Documents/wiki/Project-Creation)
 </details>
 
 ---
