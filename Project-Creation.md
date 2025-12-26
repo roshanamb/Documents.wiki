@@ -7,6 +7,7 @@
 
 <img width="473" height="641" alt="image" src="https://github.com/user-attachments/assets/490af2d7-e8e6-49a4-8e06-98a44c53fecf" />
 
+<img width="425" height="237" alt="image" src="https://github.com/user-attachments/assets/03bd46c1-2aa9-460f-ae25-9891d97d4c54" />
 
 
 * mkdir eCommerce
