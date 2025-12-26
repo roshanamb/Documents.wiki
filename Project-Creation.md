@@ -22,7 +22,8 @@
 
 * dotnet add ECommerce.API reference ECommerce.Application
 * dotnet add ECommerce.Application reference ECommerce.Domain
-* dotnet add ECommerce.Infrastructure reference ECommerce.Application
+* //dotnet add ECommerce.Infrastructure reference ECommerce.Application
+* dotnet add ECommerce.Application reference ECommerce.Infrastructure
 * dotnet add ECommerce.Infrastructure reference ECommerce.Domain
 
 * Build the project (dotnet build & then dotnet run)
