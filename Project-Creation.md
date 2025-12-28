@@ -1,3 +1,38 @@
+## 🏗️ Architecture
+
+This project follows **Clean Architecture** principles with clear separation of concerns:
+
+```
+ECommerce/
+├── ECommerce.Domain/          # Enterprise business rules
+│   ├── Entities/              # Domain entities (Product, Order, Customer, OrderItem)
+│   ├── Enums/                 # Domain enumerations (OrderStatus)
+│   └── Repositories/          # Repository interfaces
+│
+├── ECommerce.Application/     # Application business rules
+│   ├── DTOs/                  # Data Transfer Objects
+│   └── Services/              # Business logic services
+│       ├── Interfaces/        # Service contracts
+│       └── Implementations/   # Service implementations
+│
+├── ECommerce.Infrastructure/  # External concerns
+│   ├── Data/                  # Database context
+│   └── Repositories/          # Repository implementations
+│   └── Migrations/            # DB Migration
+│   └── Caching/               # Redis Caching implementations
+│
+└── ECommerce.API/            # Presentation layer
+    ├── Controllers/          # API endpoints
+    └── Program.cs            # Application entry point
+```
+
+### Architecture Layers
+
+1. **Domain Layer**: Contains core business entities, enums, and repository interfaces. No dependencies on other layers.
+2. **Application Layer**: Contains business logic, DTOs, and service interfaces. Depends only on Domain layer.
+3. **Infrastructure Layer**: Handles data persistence and external dependencies. Implements repository interfaces.
+4. **API Layer**: Presentation layer exposing RESTful endpoints. Depends on Application and Infrastructure layers.
+
 
 <img width="834" height="168" alt="image" src="https://github.com/user-attachments/assets/033824ff-5fa0-4934-91d6-a07049d7d4a5" />
 
