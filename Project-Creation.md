@@ -174,6 +174,12 @@ ECommerce/
 
 * dotnet add ECommerce.Infrastructure package StackExchange.Redis
 
+### RabbitMQ Package
+
+dotnet add ECommerce.Infrastructure package RabbitMQ.Client --version 6.8.1
+dotnet add ECommerce.Infrastructure package Microsoft.Extensions.Configuration.Binder
+dotnet add ECommerce.Infrastructure package Microsoft.Extensions.Hosting --version 8.0.1
+
 ### DB Integration
 
 1. Pull & run SQL Server from Docker Hub (`docker pull mcr.microsoft.com/mssql/server:2022-latest`)
