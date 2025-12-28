@@ -57,6 +57,10 @@
 * dotnet add ECommerce.Infrastructure package Microsoft.Extensions.Configuration.FileExtensions
 * dotnet add ECommerce.Infrastructure package Microsoft.Extensions.Configuration.Json
 
+### Redis Package
+
+* dotnet add ECommerce.Infrastructure package StackExchange.Redis
+
 ### DB Integration
 
 1. Pull & run SQL Server from Docker Hub (`docker pull mcr.microsoft.com/mssql/server:2022-latest`)
