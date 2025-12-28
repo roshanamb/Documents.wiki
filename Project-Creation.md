@@ -9,20 +9,27 @@
 
 <img width="425" height="237" alt="image" src="https://github.com/user-attachments/assets/03bd46c1-2aa9-460f-ae25-9891d97d4c54" />
 
+### Create Solution
 
 * mkdir eCommerce
 * cd eCommerce
 * dotnet new sln -n ECommerce
+
+### Create Project (WebApi,Classlib)
 
 * dotnet new webapi -n ECommerce.API
 * dotnet new classlib -n ECommerce.Application
 * dotnet new classlib -n ECommerce.Domain
 * dotnet new classlib -n ECommerce.Infrastructure
 
+### Add Projects to Solution
+
 * dotnet sln add ECommerce.API\ECommerce.API.csproj
 * dotnet sln add ECommerce.Application\ECommerce.Application.csproj
 * dotnet sln add ECommerce.Domain\ECommerce.Domain.csproj
 * dotnet sln add ECommerce.Infrastructure\ECommerce.Infrastructure.csproj
+
+### Add References to Project
 
 * dotnet add ECommerce.API reference ECommerce.Application
 * dotnet add ECommerce.Application reference ECommerce.Domain
@@ -30,12 +37,42 @@
 * dotnet add ECommerce.Application reference ECommerce.Infrastructure
 * dotnet add ECommerce.Infrastructure reference ECommerce.Domain
 
+### Add Swagger Package
+
 * Build the project (dotnet build & then dotnet run)
 * dotnet add ECommerce.API package Swashbuckle.AspNetCore --version 6.6.2
+
+### Add Entity Framework(EF) Core Packages
 
 * dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore --version 8.0.21**
 * dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore.Abstractions --version 8.0.21**
 * dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore.Relational --version 8.0.21**
 * dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore.Tools --version 8.0.21**
 * dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore.Design --version 8.0.21**
+
+### DB Integration
+
+1. Pull & run SQL Server from Docker Hub (`docker pull mcr.microsoft.com/mssql/server:2022-latest`)
+1. Or Run the container (works in PowerShell / Bash) [`docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Admin123!" -p 1433:1433 --name ecommerce-sqlserver -d mcr.microsoft.com/mssql/server:2022-latest`]
+1. Update connection string appsettings.json
+
+       {
+        "DatabaseProvider": "SqlServer", // "MySql" or "SqlServer"
+        "ConnectionStrings": {
+          "MySQL": "Server=localhost;Port=3306;Database=ECommerceDb;User=root;Password=Admin123!;",
+          "SqlServer": "Server=localhost,1433;Database=ECommerceDb;User Id=sa;Password=Admin123!;TrustServerCertificate=True;"
+         },
+        "Logging": {`
+          "LogLevel": {
+            "Default": "Information",
+            "Microsoft.AspNetCore": "Warning"
+          }
+         },
+        "AllowedHosts": "*"
+       }
+
+1. Now Install SQL Server Package [`dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore.SqlServer --version 8.0.21`]
+1. Create New MySqlDbContext or SqlServerDbContext for different Databases.
+
+
 
