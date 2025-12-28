@@ -33,6 +33,84 @@ ECommerce/
 3. **Infrastructure Layer**: Handles data persistence and external dependencies. Implements repository interfaces.
 4. **API Layer**: Presentation layer exposing RESTful endpoints. Depends on Application and Infrastructure layers.
 
+## 📚 API Documentation
+
+Once the application is running, access the interactive API documentation at `/swagger`.
+
+### Available Endpoints
+
+#### Products
+- `GET /api/products` - Get all products
+- `GET /api/products/{id}` - Get product by ID
+- `POST /api/products` - Create new product
+- `PUT /api/products/{id}` - Update product
+- `DELETE /api/products/{id}` - Delete product
+
+#### Customers
+- `GET /api/customers` - Get all customers
+- `GET /api/customers/{id}` - Get customer by ID
+- `POST /api/customers` - Create new customer
+- `PUT /api/customers/{id}` - Update customer
+- `DELETE /api/customers/{id}` - Delete customer
+
+#### Orders
+- `GET /api/orders` - Get all orders
+- `GET /api/orders/{id}` - Get order by ID
+- `POST /api/orders` - Create new order
+- `PUT /api/orders/{id}` - Update order
+- `DELETE /api/orders/{id}` - Delete order
+
+#### Order Items
+- `GET /api/orderitems` - Get all order items
+- `GET /api/orderitems/{id}` - Get order item by ID
+- `POST /api/orderitems` - Create new order item
+- `PUT /api/orderitems/{id}` - Update order item
+- `DELETE /api/orderitems/{id}` - Delete order item
+
+## 📁 Project Structure
+
+```
+ECommerce/
+├── ECommerce.sln                          # Solution file
+├── ECommerce.API/                         # Web API project
+│   ├── Controllers/                       # API controllers
+│   │   ├── ProductsController.cs
+│   │   ├── CustomersController.cs
+│   │   ├── OrdersController.cs
+│   │   └── OrderItemsController.cs
+│   ├── Program.cs                         # Application startup
+│   ├── appsettings.json                   # Configuration
+│   └── ECommerce.API.csproj
+├── ECommerce.Application/                 # Application layer
+│   ├── DTOs/                              # Data Transfer Objects
+│   │   ├── ProductDto.cs
+│   │   ├── CustomerDto.cs
+│   │   ├── OrderDto.cs
+│   │   └── OrderItemDto.cs
+│   ├── Services/
+│   │   ├── Interfaces/                    # Service contracts
+│   │   └── Implementations/               # Service implementations
+│   └── ECommerce.Application.csproj
+├── ECommerce.Domain/                      # Domain layer
+│   ├── Entities/                          # Domain entities
+│   │   ├── Product.cs
+│   │   ├── Customer.cs
+│   │   ├── Order.cs
+│   │   └── OrderItem.cs
+│   ├── Enums/
+│   │   └── OrderStatus.cs
+│   ├── Repositories/                      # Repository interfaces
+│   └── ECommerce.Domain.csproj
+└── ECommerce.Infrastructure/              # Infrastructure layer
+    ├── Data/
+    │   └── AppDbContext.cs               # Database context
+    ├── Repositories/                      # Repository implementations
+    │   ├── ProductRepository.cs
+    │   ├── CustomerRepository.cs
+    │   ├── OrderRepository.cs
+    │   └── OrderItemRepository.cs
+    └── ECommerce.Infrastructure.csproj
+```
 
 <img width="834" height="168" alt="image" src="https://github.com/user-attachments/assets/033824ff-5fa0-4934-91d6-a07049d7d4a5" />
 
