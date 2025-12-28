@@ -51,6 +51,12 @@
 * dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore.Design --version 8.0.21**
 * dotnet add ECommerce.Infrastructure package Microsoft.EntityFrameworkCore.SqlServer --version 8.0.21
 
+### Configuration Packages
+
+* dotnet add ECommerce.Infrastructure package Microsoft.Extensions.Configuration
+* dotnet add ECommerce.Infrastructure package Microsoft.Extensions.Configuration.FileExtensions
+* dotnet add ECommerce.Infrastructure package Microsoft.Extensions.Configuration.Json
+
 ### DB Integration
 
 1. Pull & run SQL Server from Docker Hub (`docker pull mcr.microsoft.com/mssql/server:2022-latest`)
