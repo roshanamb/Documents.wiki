@@ -4,31 +4,6 @@ This project follows **Clean Architecture** principles with clear separation of 
 
 <img width="1320" height="622" alt="image" src="https://github.com/user-attachments/assets/1791f67a-fff3-48dc-8452-7f5e8081ef01" />
 
-
-```
-ECommerce/
-├── ECommerce.Domain/          # Enterprise business rules
-│   ├── Entities/              # Domain entities (Product, Order, Customer, OrderItem)
-│   ├── Enums/                 # Domain enumerations (OrderStatus)
-│   └── Repositories/          # Repository interfaces
-│
-├── ECommerce.Application/     # Application business rules
-│   ├── DTOs/                  # Data Transfer Objects
-│   └── Services/              # Business logic services
-│       ├── Interfaces/        # Service contracts
-│       └── Implementations/   # Service implementations
-│
-├── ECommerce.Infrastructure/  # External concerns
-│   ├── Data/                  # Database context
-│   └── Repositories/          # Repository implementations
-│   └── Migrations/            # DB Migration
-│   └── Caching/               # Redis Caching implementations
-│
-└── ECommerce.API/            # Presentation layer
-    ├── Controllers/          # API endpoints
-    └── Program.cs            # Application entry point
-```
-
 ### Architecture Layers
 
 1. **Domain Layer**: Contains core business entities, enums, and repository interfaces. No dependencies on other layers.
@@ -36,11 +11,7 @@ ECommerce/
 3. **Infrastructure Layer**: Handles data persistence and external dependencies. Implements repository interfaces.
 4. **API Layer**: Presentation layer exposing RESTful endpoints. Depends on Application and Infrastructure layers.
 
-## 📚 API Documentation
-
-Once the application is running, access the interactive API documentation at `/swagger`.
-
-### Available Endpoints
+### Endpoints Structure
 
 #### Products
 
@@ -50,70 +21,54 @@ Once the application is running, access the interactive API documentation at `/s
 - `PUT /api/products/{id}` - Update product
 - `DELETE /api/products/{id}` - Delete product
 
-#### Customers
-- `GET /api/customers` - Get all customers
-- `GET /api/customers/{id}` - Get customer by ID
-- `POST /api/customers` - Create new customer
-- `PUT /api/customers/{id}` - Update customer
-- `DELETE /api/customers/{id}` - Delete customer
-
-#### Orders
-- `GET /api/orders` - Get all orders
-- `GET /api/orders/{id}` - Get order by ID
-- `POST /api/orders` - Create new order
-- `PUT /api/orders/{id}` - Update order
-- `DELETE /api/orders/{id}` - Delete order
-
-#### Order Items
-- `GET /api/orderitems` - Get all order items
-- `GET /api/orderitems/{id}` - Get order item by ID
-- `POST /api/orderitems` - Create new order item
-- `PUT /api/orderitems/{id}` - Update order item
-- `DELETE /api/orderitems/{id}` - Delete order item
-
 ## 📁 Project Structure
 
 ```
 ECommerce/
 ├── ECommerce.sln                          # Solution file
-├── ECommerce.API/                         # Web API project
-│   ├── Controllers/                       # API controllers
+├── ECommerce.API/                         # Presentation Layer - Web API project
+│   ├── Controllers/                       # API controllers (endpoints)
 │   │   ├── ProductsController.cs
 │   │   ├── CustomersController.cs
 │   │   ├── OrdersController.cs
 │   │   └── OrderItemsController.cs
-│   ├── Program.cs                         # Application startup
+│   ├── BackgroundServices/                # Background jobs
+│   │   ├── EmailNotificationConsumer.cs   # Send email notification
+│   ├── Program.cs                         # Application startup (entry point)
 │   ├── appsettings.json                   # Configuration
 │   └── ECommerce.API.csproj
-├── ECommerce.Application/                 # Application layer
+├── ECommerce.Application/                 # Application Layer - Application business rules
 │   ├── DTOs/                              # Data Transfer Objects
 │   │   ├── ProductDto.cs
 │   │   ├── CustomerDto.cs
 │   │   ├── OrderDto.cs
 │   │   └── OrderItemDto.cs
-│   ├── Services/
+│   ├── Services/                          # Business logic services
 │   │   ├── Interfaces/                    # Service contracts
 │   │   └── Implementations/               # Service implementations
 │   └── ECommerce.Application.csproj
-├── ECommerce.Domain/                      # Domain layer
+├── ECommerce.Domain/                      # Domain Layer - Enterprise business rules
 │   ├── Entities/                          # Domain entities
 │   │   ├── Product.cs
 │   │   ├── Customer.cs
 │   │   ├── Order.cs
 │   │   └── OrderItem.cs
-│   ├── Enums/
+│   ├── Enums/                             # Domain enumerations (OrderStatus)
 │   │   └── OrderStatus.cs
 │   ├── Repositories/                      # Repository interfaces
 │   └── ECommerce.Domain.csproj
-└── ECommerce.Infrastructure/              # Infrastructure layer
-    ├── Data/
-    │   └── AppDbContext.cs               # Database context
+└── ECommerce.Infrastructure/              # Infrastructure Layer - External concerns
+    ├── Data/                              # Database context
+    │   └── AppDbContext.cs                
     ├── Repositories/                      # Repository implementations
     │   ├── ProductRepository.cs
     │   ├── CustomerRepository.cs
     │   ├── OrderRepository.cs
     │   └── OrderItemRepository.cs
+    ├── Migrations/                        # DB Migration
+    ├── Caching/                           # Redis Caching implementations
     └── ECommerce.Infrastructure.csproj
+
 ```
 ### Create Solution
 
