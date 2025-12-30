@@ -2,6 +2,9 @@
 
 This project follows **Clean Architecture** principles with clear separation of concerns:
 
+<img width="1320" height="622" alt="image" src="https://github.com/user-attachments/assets/1791f67a-fff3-48dc-8452-7f5e8081ef01" />
+
+
 ```
 ECommerce/
 ├── ECommerce.Domain/          # Enterprise business rules
@@ -40,6 +43,7 @@ Once the application is running, access the interactive API documentation at `/s
 ### Available Endpoints
 
 #### Products
+
 - `GET /api/products` - Get all products
 - `GET /api/products/{id}` - Get product by ID
 - `POST /api/products` - Create new product
@@ -111,17 +115,6 @@ ECommerce/
     │   └── OrderItemRepository.cs
     └── ECommerce.Infrastructure.csproj
 ```
-
-<img width="834" height="168" alt="image" src="https://github.com/user-attachments/assets/033824ff-5fa0-4934-91d6-a07049d7d4a5" />
-
-<img width="539" height="351" alt="image" src="https://github.com/user-attachments/assets/c2a301ce-80a8-4a42-a072-b94a5a2cdad6" />
-
-<img width="382" height="427" alt="image" src="https://github.com/user-attachments/assets/8d620713-1dcd-431f-97fc-0843d19a907c" />
-
-<img width="473" height="641" alt="image" src="https://github.com/user-attachments/assets/490af2d7-e8e6-49a4-8e06-98a44c53fecf" />
-
-<img width="425" height="237" alt="image" src="https://github.com/user-attachments/assets/03bd46c1-2aa9-460f-ae25-9891d97d4c54" />
-
 ### Create Solution
 
 * mkdir eCommerce
