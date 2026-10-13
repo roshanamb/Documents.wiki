@@ -31,7 +31,7 @@
 <details>
   <summary>Operating System (OS)</summary>
 
-* [Topics](https://github.com/roshanamb/Documents/wiki/OS_Topics)
+* [Topics](https://github.com/roshanamb/Documents/wiki/Operating-System)
 </details>
 
 ***
